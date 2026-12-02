@@ -330,8 +330,8 @@ ${txt(W / 2, 236, langLabel, { size: 10, fill: p.dim, anchor: 'middle', ls: 0.5 
   <ellipse cx="22" cy="1" rx="22" ry="3" fill="${p.ink}" opacity="0.12"/>
   <g transform="scale(0.5)">
     <g transform="translate(0,-94)">
-      <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.24s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run1, 0, 0, { fill: p.sprite })}</g>
-      <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.24s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run2, 0, 0, { fill: p.sprite })}</g>
+      <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run1, 0, 0, { fill: p.sprite })}</g>
+      <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run2, 0, 0, { fill: p.sprite })}</g>
     </g>
   </g>
 </g>
@@ -380,34 +380,38 @@ function buildDinoRun(d, p, dark) {
   const gridH = 7 * STEP - 2;
   const gridBottom = gridY + gridH;
   const dinoX = 72;
-  const L = 1400, T = 20, v = L / T;
+  const L = 1400, T = 8, v = L / T;
 
   // obstacles: x, kind, sprite index
   const obstacles = [
     { x: 320, kind: 'cactus', idx: 2 },
-    { x: 560, kind: 'cactus', idx: 0 },
-    { x: 760, kind: 'bird', idx: 0 },
-    { x: 1080, kind: 'cactus', idx: 1 },
-    { x: 1300, kind: 'cactus', idx: 2 },
+    { x: 700, kind: 'cactus', idx: 0 },
+    { x: 980, kind: 'bird', idx: 0 },
+    { x: 1300, kind: 'cactus', idx: 1 },
   ];
 
-  // arrival times at the dino, then schedule jumps / ducks
+  // collision windows: obstacle left edge reaches the dino front,
+  // obstacle right edge leaves the dino back
+  const dinoFront = dinoX + 88;
   const events = obstacles.map(o => {
-    let t = (o.x - dinoX) / v;
-    while (t < 0) t += T;
-    return { ...o, t: ((t % T) + T) % T };
-  }).sort((a, b) => a.t - b.t);
+    const s = o.kind === 'bird' ? SPRITES.bird[o.idx] : SPRITES.cactus[o.idx];
+    const tStart = ((o.x - dinoFront) / v + T) % T;
+    const tEnd = ((o.x + s.w - dinoX) / v + T) % T;
+    return { ...o, tStart, tEnd, width: s.w };
+  }).sort((a, b) => a.tStart - b.tStart);
 
   const jumps = [];
   const ducks = [];
   let lastEnd = -10;
   for (const e of events) {
-    if (e.kind === 'bird') {
-      const start = e.t - 0.55, dur = 1.1;
-      if (start > lastEnd + 0.15) { ducks.push([start, start + dur]); lastEnd = start + dur; }
-    } else {
-      const start = e.t - 0.9, dur = 1.6;
-      if (start > lastEnd + 0.15) { jumps.push([start, start + dur]); lastEnd = start + dur; }
+    // jump 0.35s before the cactus reaches the head, hold until it fully passes;
+    // duck 0.3s before the bird reaches the head, hold until it fully passes
+    const start = e.kind === 'bird' ? e.tStart - 0.3 : e.tStart - 0.35;
+    const end = e.kind === 'bird' ? e.tEnd + 0.2 : e.tEnd + 0.15;
+    if (start > lastEnd + 0.04) {
+      if (e.kind === 'bird') ducks.push([start, end]);
+      else jumps.push([start, end]);
+      lastEnd = end;
     }
   }
 
@@ -477,8 +481,8 @@ function buildDinoRun(d, p, dark) {
   }
 
   const bird = (x, y) => `<g transform="translate(${x} ${y}) scale(-1 1) translate(-92 0)">
-    <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.18s" repeatCount="indefinite"/>${sprite(SPRITES.bird[0], 0, 0, { fill: p.sprite })}</g>
-    <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.18s" repeatCount="indefinite"/>${sprite(SPRITES.bird[1], 0, 0, { fill: p.sprite })}</g>
+    <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.14s" repeatCount="indefinite"/>${sprite(SPRITES.bird[0], 0, 0, { fill: p.sprite })}</g>
+    <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.14s" repeatCount="indefinite"/>${sprite(SPRITES.bird[1], 0, 0, { fill: p.sprite })}</g>
   </g>`;
 
   const obstacleGroup = `<g><animateTransform attributeName="transform" type="translate" from="0 0" to="${-L} 0" dur="${T}s" repeatCount="indefinite"/>
@@ -497,12 +501,12 @@ ${obstacles.map(o => {
 <desc>Official T-Rex sprites running over a ${nW}-week GitHub contribution grid. ${d.total} contributions.</desc>
 ${panel(W, H, p)}
 ${sky}
-${cloud(700, 92, 34)}${cloud(960, 70, 46)}${cloud(500, 112, 58)}
+${cloud(700, 92, 24)}${cloud(960, 70, 32)}${cloud(500, 112, 42)}
 
 ${fontText(`HI ${pad(d.total)}`, 878, 16, { fill: p.sub, anchor: 'right' })}
 
 <line x1="0" y1="${G}" x2="${W}" y2="${G}" stroke="${p.ground}" stroke-width="2"/>
-<g transform="translate(0,${G + 6})"><g>${Array.from({ length: 21 }, (_, i) => `<rect x="${i * 47}" y="0" width="${7 + (i % 3)}" height="2" fill="${p.speckle}"/>`).join('')}<animateTransform attributeName="transform" type="translate" from="0 0" to="-47 0" dur="0.7s" repeatCount="indefinite"/></g></g>
+<g transform="translate(0,${G + 6})"><g>${Array.from({ length: 21 }, (_, i) => `<rect x="${i * 47}" y="0" width="${7 + (i % 3)}" height="2" fill="${p.speckle}"/>`).join('')}<animateTransform attributeName="transform" type="translate" from="0 0" to="-47 0" dur="0.27s" repeatCount="indefinite"/></g></g>
 
 ${obstacleGroup}
 
@@ -512,8 +516,8 @@ ${obstacleGroup}
     <animateTransform attributeName="transform" type="translate" values="${jumpValues}" keyTimes="${jumpTimes.map(t => (t / T).toFixed(4)).join(';')}" calcMode="linear" dur="${T}s" repeatCount="indefinite"/>
     <g>${visibilityAnim(jumps.concat(ducks), T, 1)}
       <g transform="translate(0,-94)">
-        <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.24s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run1, 0, 0, { fill: p.sprite })}</g>
-        <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.24s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run2, 0, 0, { fill: p.sprite })}</g>
+        <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run1, 0, 0, { fill: p.sprite })}</g>
+        <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.run2, 0, 0, { fill: p.sprite })}</g>
       </g>
     </g>
     <g>${visibilityAnim(jumps, T, 0)}
@@ -521,8 +525,8 @@ ${obstacleGroup}
     </g>
     <g>${visibilityAnim(ducks, T, 0)}
       <g transform="translate(0,-60)">
-        <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.2s" repeatCount="indefinite"/>${sprite(SPRITES.dino.duck1, 0, 0, { fill: p.sprite })}</g>
-        <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.2s" repeatCount="indefinite"/>${sprite(SPRITES.dino.duck2, 0, 0, { fill: p.sprite })}</g>
+        <g><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.duck1, 0, 0, { fill: p.sprite })}</g>
+        <g><animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.16s" repeatCount="indefinite"/>${sprite(SPRITES.dino.duck2, 0, 0, { fill: p.sprite })}</g>
       </g>
     </g>
   </g>
