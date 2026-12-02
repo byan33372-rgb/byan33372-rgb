@@ -18,9 +18,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade.svg" />
-  <img alt="Delicious arcade game stats" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade.svg?v=2" />
+  <img alt="Delicious arcade game stats" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/stats-arcade.svg?v=2" />
 </picture>
 
 </div>
@@ -32,9 +32,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run.svg" />
-  <img alt="Chrome dino running across the contribution graph" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run.svg?v=2" />
+  <img alt="Chrome dino running across the contribution graph" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/dino-run.svg?v=2" />
 </picture>
 
 </div>
@@ -61,9 +61,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout.svg" />
-  <img alt="Delicious local tech stack loadout" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout.svg?v=2" />
+  <img alt="Delicious local tech stack loadout" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/tech-loadout.svg?v=2" />
 </picture>
 
 </div>
@@ -75,9 +75,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card.svg" />
-  <img alt="Delicious player card with six-axis radar" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card.svg?v=2" />
+  <img alt="Delicious player card with six-axis radar" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/player-card.svg?v=2" />
 </picture>
 
 </div>
@@ -89,9 +89,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom.svg" />
-  <img alt="Isometric 3D contribution kingdom" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom.svg?v=2" />
+  <img alt="Isometric 3D contribution kingdom" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-kingdom.svg?v=2" />
 </picture>
 
 </div>
@@ -103,9 +103,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake.svg" />
-  <img alt="Contribution snake bonus stage" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake.svg?v=2" />
+  <img alt="Contribution snake bonus stage" width="100%" src="https://raw.githubusercontent.com/byan33372-rgb/byan33372-rgb/main/assets/contribution-snake.svg?v=2" />
 </picture>
 
 </div>
