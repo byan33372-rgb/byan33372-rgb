@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" role="img" aria-label="Local tech stack equipment screen">
+<title>TECH LOADOUT · 装备栏</title>
+<desc>Actual development environments installed on this Windows machine.</desc>
+<rect x="0.5" y="0.5" width="919" height="479" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0 14V0h14M906 0h14v14M0 466v14h14M906 480h14v-14" fill="none" stroke="#1a7f37" stroke-width="2" opacity="0.8"/>
+
+<text x="28" y="40" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700" letter-spacing="3" fill="#1f2328" text-anchor="start" opacity="1">TECH LOADOUT</text>
+<text x="254" y="40" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" letter-spacing="1" fill="#57606a" text-anchor="start" opacity="1">· 装备栏</text>
+<text x="892" y="40" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" letter-spacing="1.5" fill="#57606a" text-anchor="end" opacity="1">PLAYER 01 · DELICIOUS</text>
+<line x1="28" y1="52" x2="892" y2="52" stroke="#d8dee4" stroke-width="1"/>
+
+<rect x="28" y="64" width="232" height="340" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="44" y="88" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#1f2328" text-anchor="start" opacity="1">DELICIOUS</text>
+<text x="44" y="104" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">DESKTOP ARTISAN</text>
+<rect x="44" y="116" width="200" height="190" fill="#ffffff" stroke="#d0d7de"/>
+<g transform="translate(56 117) scale(2)" shape-rendering="crispEdges"><path d="M48 4h32v4h-32zM44 8h40v2h-40zM44 14h40v12h-40zM44 10h8v4h-8zM44 86h8v4h-8zM56 10h28v4h-28zM44 26h20v4h-20zM44 30h32v4h-32zM4 34h4v8h-4zM40 34h20v4h-20zM34 38h26v4h-26zM4 42h8v4h-8zM28 42h40v4h-40zM4 46h12v4h-12zM24 46h36v4h-36zM64 46h4v4h-4zM4 50h56v8h-56zM8 58h52v2h-52zM8 60h48v2h-48zM12 62h44v4h-44zM16 66h36v4h-36zM20 70h28v4h-28zM24 74h12v4h-12zM40 74h8v4h-8zM24 78h8v4h-8zM24 86h8v4h-8zM44 78h4v8h-4zM24 82h4v4h-4z" fill="#535353"/></g>
+<text x="44" y="328" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#1a7f37" text-anchor="start" opacity="1">LV.01</text>
+<text x="44" y="344" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1.5" fill="#57606a" text-anchor="start" opacity="1">RANK C · ROOKIE</text>
+<rect x="44" y="354" width="200" height="6" fill="#d8dee4"/>
+<rect x="44" y="354" width="128" height="6" fill="#1a7f37"/>
+<text x="44" y="373" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">EXP 064 / 100</text>
+<text x="44" y="390" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">6 PUBLIC QUESTS · 64 EXP</text>
+
+<g>
+      <rect x="280" y="64" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="280" y="64" width="3" height="76" fill="#512BD4"/>
+      <rect x="292" y="88" width="38" height="38" rx="8" fill="#512BD4"/><text x="311" y="113" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#ffffff" text-anchor="middle" opacity="1">C#</text>
+      <text x="340" y="82" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">WEAPON</text>
+      <text x="340" y="102" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">C# / .NET</text>
+      <text x="340" y="118" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#512BD4" text-anchor="start" opacity="1">SDK 10.0.404</text>
+      <text x="340" y="131" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">WPF · WinForms · SQLite</text>
+      <rect x="562" y="76" width="5" height="5" fill="#9a6700"/><rect x="553" y="76" width="5" height="5" fill="#9a6700"/><rect x="544" y="76" width="5" height="5" fill="#9a6700"/><rect x="535" y="76" width="5" height="5" fill="#9a6700"/>
+      <text x="568" y="91" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#9a6700" text-anchor="end" opacity="1">LEGENDARY</text>
+    </g><g>
+      <rect x="594" y="64" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="594" y="64" width="3" height="76" fill="#7F52FF"/>
+      <rect x="606" y="88" width="38" height="38" rx="8" fill="#7F52FF"/><text x="625" y="114" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="700" letter-spacing="0" fill="#ffffff" text-anchor="middle" opacity="1">K</text>
+      <text x="654" y="82" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">SHIELD</text>
+      <text x="654" y="102" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">Kotlin / Android</text>
+      <text x="654" y="118" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#7F52FF" text-anchor="start" opacity="1">SDK 36 · JDK 17/21</text>
+      <text x="654" y="131" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Compose · Gradle 8.10.2</text>
+      <rect x="876" y="76" width="5" height="5" fill="#8250df"/><rect x="867" y="76" width="5" height="5" fill="#8250df"/><rect x="858" y="76" width="5" height="5" fill="#8250df"/><rect x="849" y="76" width="5" height="5" fill="#d8dee4"/>
+      <text x="882" y="91" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#8250df" text-anchor="end" opacity="1">EPIC</text>
+    </g><g>
+      <rect x="280" y="152" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="280" y="152" width="3" height="76" fill="#3178C6"/>
+      <rect x="292" y="176" width="38" height="38" rx="8" fill="#3178C6"/><text x="311" y="201" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" letter-spacing="0" fill="#ffffff" text-anchor="middle" opacity="1">TS</text>
+      <text x="340" y="170" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">RING</text>
+      <text x="340" y="190" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">TypeScript / Node</text>
+      <text x="340" y="206" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#3178C6" text-anchor="start" opacity="1">Node 24.22.1</text>
+      <text x="340" y="219" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">React · WebView2 · pnpm 12.11.2</text>
+      <rect x="562" y="164" width="5" height="5" fill="#8250df"/><rect x="553" y="164" width="5" height="5" fill="#8250df"/><rect x="544" y="164" width="5" height="5" fill="#8250df"/><rect x="535" y="164" width="5" height="5" fill="#d8dee4"/>
+      <text x="568" y="179" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#8250df" text-anchor="end" opacity="1">EPIC</text>
+    </g><g>
+      <rect x="594" y="152" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="594" y="152" width="3" height="76" fill="#3776AB"/>
+      <rect x="606" y="176" width="38" height="38" rx="8" fill="#3776AB"/><rect x="614" y="184" width="13" height="13" rx="6" fill="#FFD43B"/><rect x="623" y="193" width="13" height="13" rx="6" fill="#4B8BBE"/><circle cx="618" cy="189" r="1.4" fill="#3776AB"/><circle cx="632" cy="200" r="1.4" fill="#FFD43B"/>
+      <text x="654" y="170" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">ARMOR</text>
+      <text x="654" y="190" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">Python</text>
+      <text x="654" y="206" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#3776AB" text-anchor="start" opacity="1">3.14.2 / 3.13.0</text>
+      <text x="654" y="219" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Flask · Pillow · NumPy</text>
+      <rect x="876" y="164" width="5" height="5" fill="#0969da"/><rect x="867" y="164" width="5" height="5" fill="#0969da"/><rect x="858" y="164" width="5" height="5" fill="#d8dee4"/><rect x="849" y="164" width="5" height="5" fill="#d8dee4"/>
+      <text x="882" y="179" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#0969da" text-anchor="end" opacity="1">RARE</text>
+    </g><g>
+      <rect x="280" y="240" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="280" y="240" width="3" height="76" fill="#02569B"/>
+      <rect x="292" y="264" width="38" height="38" rx="8" fill="#02569B"/><path d="M302 273 L314 285 L308 291 L302 285 Z" fill="#47C5FB"/><path d="M310 285 L320 295 L308 295 L302 289 Z" fill="#47C5FB"/><path d="M308 291 L313 296 L320 289 L315 284 Z" fill="#00B4AB"/>
+      <text x="340" y="258" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">BOOTS</text>
+      <text x="340" y="278" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">Flutter / Dart</text>
+      <text x="340" y="294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#02569B" text-anchor="start" opacity="1">3.50.0 / 3.14.0</text>
+      <text x="340" y="307" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Android + Windows desktop</text>
+      <rect x="562" y="252" width="5" height="5" fill="#0969da"/><rect x="553" y="252" width="5" height="5" fill="#0969da"/><rect x="544" y="252" width="5" height="5" fill="#d8dee4"/><rect x="535" y="252" width="5" height="5" fill="#d8dee4"/>
+      <text x="568" y="267" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#0969da" text-anchor="end" opacity="1">RARE</text>
+    </g><g>
+      <rect x="594" y="240" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="594" y="240" width="3" height="76" fill="#F05032"/>
+      <rect x="606" y="264" width="38" height="38" rx="8" fill="#F05032"/><path d="M625 271 L637 283 L625 295 L613 283 Z" fill="none" stroke="#ffffff" stroke-width="1.5"/><circle cx="625" cy="277" r="2.4" fill="#ffffff"/><circle cx="620" cy="287" r="2.4" fill="#ffffff"/><circle cx="630" cy="287" r="2.4" fill="#ffffff"/><path d="M625 279 V285 M620 287 H630" stroke="#ffffff" stroke-width="1.5"/>
+      <text x="654" y="258" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">TOOL</text>
+      <text x="654" y="278" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">Git / GitHub CLI</text>
+      <text x="654" y="294" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#F05032" text-anchor="start" opacity="1">2.55.0 / 2.97.0</text>
+      <text x="654" y="307" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Actions · gh · Git Bash</text>
+      <rect x="876" y="252" width="5" height="5" fill="#1a7f37"/><rect x="867" y="252" width="5" height="5" fill="#d8dee4"/><rect x="858" y="252" width="5" height="5" fill="#d8dee4"/><rect x="849" y="252" width="5" height="5" fill="#d8dee4"/>
+      <text x="882" y="267" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#1a7f37" text-anchor="end" opacity="1">UNCOMMON</text>
+    </g><g>
+      <rect x="280" y="328" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="280" y="328" width="3" height="76" fill="#007ACC"/>
+      <rect x="292" y="352" width="38" height="38" rx="8" fill="#007ACC"/><text x="311" y="377" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" letter-spacing="0" fill="#ffffff" text-anchor="middle" opacity="1">&lt;/&gt;</text>
+      <text x="340" y="346" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">SCROLL</text>
+      <text x="340" y="366" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">VS Code</text>
+      <text x="340" y="382" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#007ACC" text-anchor="start" opacity="1">1.139.0</text>
+      <text x="340" y="395" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Edit · Debug · Tasks</text>
+      <rect x="562" y="340" width="5" height="5" fill="#8c959f"/><rect x="553" y="340" width="5" height="5" fill="#d8dee4"/><rect x="544" y="340" width="5" height="5" fill="#d8dee4"/><rect x="535" y="340" width="5" height="5" fill="#d8dee4"/>
+      <text x="568" y="355" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="end" opacity="1">COMMON</text>
+    </g><g>
+      <rect x="594" y="328" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
+      <rect x="594" y="328" width="3" height="76" fill="#00599C"/>
+      <rect x="606" y="352" width="38" height="38" rx="8" fill="#00599C"/><text x="625" y="377" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="0" fill="#ffffff" text-anchor="middle" opacity="1">C++</text>
+      <text x="654" y="346" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">COMPASS</text>
+      <text x="654" y="366" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0" fill="#1f2328" text-anchor="start" opacity="1">C / C++</text>
+      <text x="654" y="382" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="0" fill="#00599C" text-anchor="start" opacity="1">GCC 10.3.0</text>
+      <text x="654" y="395" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">TDM64 · GNU Make 3.82</text>
+      <rect x="876" y="340" width="5" height="5" fill="#1a7f37"/><rect x="867" y="340" width="5" height="5" fill="#d8dee4"/><rect x="858" y="340" width="5" height="5" fill="#d8dee4"/><rect x="849" y="340" width="5" height="5" fill="#d8dee4"/>
+      <text x="882" y="355" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="6.5" font-weight="400" letter-spacing="1" fill="#1a7f37" text-anchor="end" opacity="1">UNCOMMON</text>
+    </g>
+
+<line x1="28" y1="418" x2="892" y2="418" stroke="#d8dee4" stroke-width="1"/>
+<text x="28" y="434" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="3" fill="#1a7f37" text-anchor="start" opacity="1">TOOLCHAIN</text>
+<text x="108" y="434" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">Android SDK 35 / 36  ·  Build-Tools 34 / 35 / 36  ·  NDK 28.2.13676358  ·  Emulator 37.2.13  ·  Gradle 8.10.2  ·  JDK 17.0.21 / 21.0.13</text>
+<text x="108" y="447" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">CMake 3.22.1  ·  SQLite 3.50.4  ·  Chrome 158  ·  Edge 143  ·  7-Zip 26.03  ·  LibreOffice 26.8</text>
+<text x="28" y="461" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8250df" text-anchor="start" opacity="1">AI CLI  opencode 2.2.1  ·  dsh 0.2.0-rc.2  ·  iflow-cli 0.5.18</text>
+<text x="28" y="474" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="start" opacity="1">OS  Windows 11 10.0.26100 x64  ·  SHELL  PowerShell 5.1.26100.8457 / Git Bash</text>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#1f2328" opacity="0.035"/></pattern></defs><rect width="920" height="480" fill="url(#scan)" pointer-events="none"/>
+</svg>

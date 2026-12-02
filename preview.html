@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delicious · GitHub Profile Preview</title>
+<style>
+  :root { color-scheme: dark; }
+  [data-theme="dark"] {
+    --bg: #0d1117; --panel: #161b22; --panel2: #0d1117;
+    --border: #30363d; --text: #f0f6fc; --muted: #8b949e; --dim: #6e7681;
+    --green: #39d353; --blue: #58a6ff; --amber: #f0b429; --red: #f85149;
+  }
+  [data-theme="light"] {
+    color-scheme: light;
+    --bg: #ffffff; --panel: #f6f8fa; --panel2: #ffffff;
+    --border: #d0d7de; --text: #1f2328; --muted: #57606a; --dim: #8c959f;
+    --green: #1a7f37; --blue: #0969da; --amber: #9a6700; --red: #cf222e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.6; transition: background .2s, color .2s;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between;
+    max-width: 100%; padding: 10px 22px;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+  }
+  .brand { font-family: "Cascadia Mono", Consolas, monospace; font-size: 12px; letter-spacing: 2px; color: var(--green); }
+  .brand span { color: var(--muted); letter-spacing: 1px; }
+  #theme {
+    font-family: "Cascadia Mono", Consolas, monospace; font-size: 11px; letter-spacing: 1.5px;
+    color: var(--text); background: var(--panel); border: 1px solid var(--border);
+    padding: 7px 12px; cursor: pointer;
+  }
+  #theme:hover { border-color: var(--green); color: var(--green); }
+  .page { max-width: 920px; margin: 0 auto; padding: 46px 24px 90px; }
+  .hero { text-align: center; padding-bottom: 34px; border-bottom: 1px solid var(--border); }
+  .avatar { width: 130px; height: 130px; border-radius: 50%; border: 1px solid var(--border); object-fit: cover; }
+  h1 { margin: 16px 0 12px; font-size: 34px; letter-spacing: 1px; font-weight: 700; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: "Cascadia Mono", Consolas, monospace; font-size: 10px; letter-spacing: 1px;
+    padding: 4px 9px; border: 1px solid var(--border); background: var(--panel); color: var(--muted);
+  }
+  .badge b { color: var(--text); font-weight: 600; }
+  .badge.green { border-color: color-mix(in srgb, var(--green) 55%, var(--border)); }
+  .badge.green b { color: var(--green); }
+  section.block { padding-top: 38px; border-top: 1px solid var(--border); }
+  section.block:first-of-type { border-top: none; }
+  .sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+  .sec-head h2 {
+    margin: 0; font-family: "Cascadia Mono", Consolas, monospace;
+    font-size: 19px; letter-spacing: 1.5px; font-weight: 700;
+  }
+  .sec-head .zh { color: var(--muted); font-size: 12px; letter-spacing: 1px; }
+  .art {
+    display: block; width: 100%; height: auto;
+    border: 1px solid var(--border); background: var(--panel2);
+    image-rendering: auto;
+  }
+  .art + .art { margin-top: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-family: "Cascadia Mono", Consolas, monospace; font-size: 10px; letter-spacing: 1.5px; color: var(--muted); font-weight: 600; }
+  td.rank { text-align: center; width: 52px; font-family: "Cascadia Mono", Consolas, monospace; font-weight: 700; color: var(--green); }
+  code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 11px; color: var(--muted); background: var(--panel); border: 1px solid var(--border); padding: 1px 5px; white-space: nowrap; }
+  .quest a { font-weight: 700; }
+  .browse { margin-top: 14px; font-family: "Cascadia Mono", Consolas, monospace; font-size: 11px; letter-spacing: 1px; }
+  details { border: 1px solid var(--border); background: var(--panel); padding: 0 16px 6px; margin-top: 14px; }
+  summary { cursor: pointer; padding: 13px 0; font-family: "Cascadia Mono", Consolas, monospace; font-size: 12px; letter-spacing: 1.5px; color: var(--green); }
+  details table { font-size: 12.5px; }
+  details td:first-child { width: 120px; font-family: "Cascadia Mono", Consolas, monospace; font-size: 10px; letter-spacing: 1px; color: var(--muted); white-space: nowrap; }
+  details td:nth-child(2) { white-space: nowrap; }
+  .sub { margin-top: 10px; color: var(--dim); font-size: 11px; font-family: "Cascadia Mono", Consolas, monospace; }
+  .footer { margin-top: 54px; padding-top: 26px; border-top: 1px solid var(--border); text-align: center; color: var(--dim); font-family: "Cascadia Mono", Consolas, monospace; font-size: 10px; letter-spacing: 2px; }
+  .note { margin: 18px 0 0; text-align: center; color: var(--dim); font-family: "Cascadia Mono", Consolas, monospace; font-size: 10px; letter-spacing: 1px; }
+  @media (max-width: 640px) {
+    .page { padding: 28px 14px 60px; }
+    h1 { font-size: 27px; }
+    .sec-head h2 { font-size: 16px; }
+    th:nth-child(4), td:nth-child(4) { display: none; }
+    details td:nth-child(2) { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">DELICIOUS<span> · PROFILE PREVIEW</span></div>
+  <button id="theme" type="button">☀ LIGHT</button>
+</div>
+
+<main class="page">
+  <div class="hero">
+    <img class="avatar" src="assets/avatar.jpg" alt="Delicious avatar" />
+    <h1>Delicious</h1>
+    <div class="badges">
+      <span class="badge"><b>GitHub</b> byan33372-rgb</span>
+      <span class="badge green"><b>PLAYER</b> 01</span>
+      <span class="badge green"><b>LV</b> 01</span>
+      <span class="badge"><b>OS</b> WINDOWS 11</span>
+    </div>
+    <p class="note">LOCAL PREVIEW · 部署后显示在 github.com/byan33372-rgb</p>
+  </div>
+
+  <section class="block">
+    <div class="sec-head"><h2>🕹️ GAME STATS</h2><span class="zh">游戏统计数据</span></div>
+    <img class="art" data-dark="assets/stats-arcade-dark.svg" data-light="assets/stats-arcade.svg" src="assets/stats-arcade-dark.svg" alt="Arcade game stats" />
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>🦖 CHROME DINO</h2><span class="zh">贡献游戏 · 官方精灵重构版</span></div>
+    <img class="art" data-dark="assets/dino-run-dark.svg" data-light="assets/dino-run.svg" src="assets/dino-run-dark.svg" alt="Chrome dino running across contribution graph" />
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>⚔️ QUEST LOG</h2><span class="zh">任务日志</span></div>
+    <table>
+      <thead><tr><th>RANK</th><th>QUEST</th><th>CLASS</th><th>LOG</th></tr></thead>
+      <tbody>
+        <tr><td class="rank">S</td><td class="quest"><a href="https://github.com/byan33372-rgb/ChessBox">ChessBox</a></td><td><code>TypeScript</code></td><td>自托管桌游大厅 — 象棋 · 国际象棋 · 围棋 · 五子棋 · 跳棋 · 三国杀 · UNO</td></tr>
+        <tr><td class="rank">A</td><td class="quest"><a href="https://github.com/byan33372-rgb/mvxxcb-write">mvxxcb-write</a></td><td><code>C# · WPF</code></td><td>茶间 — 单机离线中文小说创作工作站 · WebView2 + React + SQLite</td></tr>
+        <tr><td class="rank">A</td><td class="quest"><a href="https://github.com/byan33372-rgb/mvxxcb-Reader-Android">mvxxcb-Reader-Android</a></td><td><code>Kotlin · Compose</code></td><td>简阅 Android — 粘贴网址识别整本小说、全本采集 TXT、连续阅读</td></tr>
+        <tr><td class="rank">B</td><td class="quest"><a href="https://github.com/byan33372-rgb/mvxxcb-Reader-Flutter">mvxxcb-Reader-Flutter</a></td><td><code>Flutter · Dart</code></td><td>简阅跨端版 — Android + Windows 双端小说阅读器</td></tr>
+        <tr><td class="rank">B</td><td class="quest"><a href="https://github.com/byan33372-rgb/mvxxcb-restrain">mvxxcb-restrain</a></td><td><code>C# · .NET 8</code></td><td>前台优先的进程 IO / CPU 调度器 · 后台扫描时自动让路</td></tr>
+        <tr><td class="rank">B</td><td class="quest"><a href="https://github.com/byan33372-rgb/mvxxcb-Reader">mvxxcb-Reader</a></td><td><code>Kotlin</code></td><td>简阅 Android 原生版 — 网页小说整本采集与连续阅读</td></tr>
+      </tbody>
+    </table>
+    <div class="browse">➡️ <a href="https://github.com/byan33372-rgb?tab=repositories">BROWSE ALL QUESTS</a></div>
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>🎒 TECH LOADOUT</h2><span class="zh">装备栏 · 本机真实环境</span></div>
+    <img class="art" data-dark="assets/tech-loadout-dark.svg" data-light="assets/tech-loadout.svg" src="assets/tech-loadout-dark.svg" alt="Local tech stack loadout" />
+    <details open>
+      <summary>📜 FULL INVENTORY · 完整环境清单</summary>
+      <table>
+        <tbody>
+          <tr><td>OS</td><td>Windows 11 家庭版</td><td>10.0.26100 · x64</td></tr>
+          <tr><td>SHELL</td><td>PowerShell / Git Bash</td><td>5.1.26100.8457 / GNU Bash</td></tr>
+          <tr><td>.NET</td><td>.NET SDK</td><td>10.0.404</td></tr>
+          <tr><td>.NET</td><td>.NET Runtimes</td><td>8.0.21 · 8.0.29 · 10.0.8 · 10.0.10 · 10.0.11</td></tr>
+          <tr><td>.NET</td><td>Desktop</td><td>WPF · WinForms · SQLite</td></tr>
+          <tr><td>JVM</td><td>Microsoft OpenJDK</td><td>17.0.21 · 21.0.13</td></tr>
+          <tr><td>ANDROID</td><td>Android SDK</td><td>Platforms 35 / 36 · Build-Tools 34 / 35 / 36</td></tr>
+          <tr><td>ANDROID</td><td>NDK / Emulator / ADB</td><td>28.2.13676358 / 37.2.13 / 37.0.1</td></tr>
+          <tr><td>ANDROID</td><td>Build</td><td>Gradle 8.10.2 · CMake 3.22.1</td></tr>
+          <tr><td>KOTLIN</td><td>Kotlin / Compose</td><td>Project-level via Android Gradle</td></tr>
+          <tr><td>FLUTTER</td><td>Flutter / Dart</td><td>3.50.0 / 3.14.0</td></tr>
+          <tr><td>NODE</td><td>Node.js / npm / pnpm</td><td>24.22.1 / 11.19.1 / 12.11.2</td></tr>
+          <tr><td>WEB</td><td>TypeScript / React</td><td>Project-level via npm / pnpm</td></tr>
+          <tr><td>PYTHON</td><td>Python / pip</td><td>3.14.2 · 3.13.0 / 25.3</td></tr>
+          <tr><td>PYTHON</td><td>Key libraries</td><td>Flask 3.1.3 · aiohttp 3.13.3 · NumPy 2.4.3 · Pillow 12.3.0 · dashscope 1.25.14 · python-docx 1.2.0 · python-pptx 1.0.2 · requests 2.32.5</td></tr>
+          <tr><td>C / C++</td><td>GCC / G++ / GNU Make</td><td>10.3.0 (TDM64) / 3.82.90</td></tr>
+          <tr><td>TOOLS</td><td>Git / GitHub CLI</td><td>2.55.0 / 2.97.0</td></tr>
+          <tr><td>TOOLS</td><td>VS Code / VS Build Tools</td><td>1.139.0 / 2022 17.14.23</td></tr>
+          <tr><td>TOOLS</td><td>7-Zip / LibreOffice</td><td>26.03 / 26.8.0.3</td></tr>
+          <tr><td>BROWSERS</td><td>Chrome / Edge</td><td>158.0.8127.107 / 143.0.3650.80</td></tr>
+          <tr><td>DATABASE</td><td>SQLite</td><td>3.50.4 (Python; embedded in apps)</td></tr>
+          <tr><td>AI CLI</td><td>opencode / dsh / iflow-cli</td><td>2.2.1 / 0.2.0-rc.2 / 0.5.18</td></tr>
+        </tbody>
+      </table>
+      <p class="sub">未检测到：Docker · WSL · Go · Rust · MySQL · PostgreSQL · Redis · MongoDB · Android Studio</p>
+    </details>
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>🧬 PLAYER CARD</h2><span class="zh">角色面板 · 六维雷达</span></div>
+    <img class="art" data-dark="assets/player-card-dark.svg" data-light="assets/player-card.svg" src="assets/player-card-dark.svg" alt="Player card with radar" />
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>🌐 CONTRIBUTION KINGDOM</h2><span class="zh">贡献大陆 · 等距 3D</span></div>
+    <img class="art" data-dark="assets/contribution-kingdom-dark.svg" data-light="assets/contribution-kingdom.svg" src="assets/contribution-kingdom-dark.svg" alt="Isometric contribution kingdom" />
+  </section>
+
+  <section class="block">
+    <div class="sec-head"><h2>🐍 CONTRIBUTION SNAKE</h2><span class="zh">贡献贪吃蛇 · BONUS STAGE</span></div>
+    <img class="art" data-dark="assets/contribution-snake-dark.svg" data-light="assets/contribution-snake.svg" src="assets/contribution-snake-dark.svg" alt="Contribution snake" />
+  </section>
+
+  <div class="footer">INSERT COIN · 2026 · PRESS START</div>
+</main>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('theme');
+  const apply = theme => {
+    root.dataset.theme = theme;
+    btn.textContent = theme === 'dark' ? '☀ LIGHT' : '☾ DARK';
+    document.querySelectorAll('img[data-dark]').forEach(img => {
+      img.src = theme === 'dark' ? img.dataset.dark : img.dataset.light;
+    });
+    try { localStorage.setItem('delicious-theme', theme); } catch (e) {}
+  };
+  btn.addEventListener('click', () => apply(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  let saved = 'dark';
+  try { saved = localStorage.getItem('delicious-theme') || 'dark'; } catch (e) {}
+  const initial = new URLSearchParams(location.search).get('theme') || saved;
+  apply(initial);
+</script>
+</body>
+</html>

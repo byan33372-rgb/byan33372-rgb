@@ -1,0 +1,101 @@
+{
+  "os": {
+    "name": "Windows 11",
+    "version": "10.0.26100",
+    "arch": "x64",
+    "shell": "PowerShell 5.1.26100.8457 / Git Bash"
+  },
+  "slots": [
+    {
+      "slot": "WEAPON",
+      "name": "C# / .NET",
+      "version": "SDK 10.0.404",
+      "detail": "WPF · WinForms · SQLite",
+      "rarity": "LEGENDARY",
+      "color": "#512BD4",
+      "icon": "dotnet"
+    },
+    {
+      "slot": "SHIELD",
+      "name": "Kotlin / Android",
+      "version": "SDK 36 · JDK 17/21",
+      "detail": "Compose · Gradle 8.10.2",
+      "rarity": "EPIC",
+      "color": "#7F52FF",
+      "icon": "kotlin"
+    },
+    {
+      "slot": "RING",
+      "name": "TypeScript / Node",
+      "version": "Node 24.22.1",
+      "detail": "React · WebView2 · pnpm 12.11.2",
+      "rarity": "EPIC",
+      "color": "#3178C6",
+      "icon": "typescript"
+    },
+    {
+      "slot": "ARMOR",
+      "name": "Python",
+      "version": "3.14.2 / 3.13.0",
+      "detail": "Flask · Pillow · NumPy",
+      "rarity": "RARE",
+      "color": "#3776AB",
+      "icon": "python"
+    },
+    {
+      "slot": "BOOTS",
+      "name": "Flutter / Dart",
+      "version": "3.50.0 / 3.14.0",
+      "detail": "Android + Windows desktop",
+      "rarity": "RARE",
+      "color": "#02569B",
+      "icon": "flutter"
+    },
+    {
+      "slot": "TOOL",
+      "name": "Git / GitHub CLI",
+      "version": "2.55.0 / 2.97.0",
+      "detail": "Actions · gh · Git Bash",
+      "rarity": "UNCOMMON",
+      "color": "#F05032",
+      "icon": "git"
+    },
+    {
+      "slot": "SCROLL",
+      "name": "VS Code",
+      "version": "1.139.0",
+      "detail": "Edit · Debug · Tasks",
+      "rarity": "COMMON",
+      "color": "#007ACC",
+      "icon": "vscode"
+    },
+    {
+      "slot": "COMPASS",
+      "name": "C / C++",
+      "version": "GCC 10.3.0",
+      "detail": "TDM64 · GNU Make 3.82",
+      "rarity": "UNCOMMON",
+      "color": "#00599C",
+      "icon": "cpp"
+    }
+  ],
+  "extras": [
+    "Android SDK 35 / 36",
+    "Build-Tools 34 / 35 / 36",
+    "NDK 28.2.13676358",
+    "Emulator 37.2.13",
+    "Gradle 8.10.2",
+    "JDK 17.0.21 / 21.0.13",
+    "CMake 3.22.1",
+    "SQLite 3.50.4",
+    "Chrome 158",
+    "Edge 143",
+    "7-Zip 26.03",
+    "LibreOffice 26.8"
+  ],
+  "ai": [
+    "opencode 2.2.1",
+    "dsh 0.2.0-rc.2",
+    "iflow-cli 0.5.18"
+  ]
+}
