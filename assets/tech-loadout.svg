@@ -17,9 +17,9 @@
 <text x="44" y="328" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#1a7f37" text-anchor="start" opacity="1">LV.01</text>
 <text x="44" y="344" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1.5" fill="#57606a" text-anchor="start" opacity="1">RANK C · ROOKIE</text>
 <rect x="44" y="354" width="200" height="6" fill="#d8dee4"/>
-<rect x="44" y="354" width="134" height="6" fill="#1a7f37"/>
-<text x="44" y="373" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">EXP 067 / 100</text>
-<text x="44" y="390" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">7 PUBLIC QUESTS · 67 EXP</text>
+<rect x="44" y="354" width="136" height="6" fill="#1a7f37"/>
+<text x="44" y="373" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">EXP 068 / 100</text>
+<text x="44" y="390" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="400" letter-spacing="1" fill="#8c959f" text-anchor="start" opacity="1">7 PUBLIC QUESTS · 68 EXP</text>
 
 <g>
       <rect x="280" y="64" width="300" height="76" fill="#f6f8fa" stroke="#d0d7de"/>
