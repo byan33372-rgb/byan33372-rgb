@@ -41,7 +41,7 @@
 
 <text x="100" y="200" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="3" fill="#8b949e" text-anchor="start" opacity="1">LANGUAGES</text>
 <rect x="100" y="208" width="744" height="8" fill="#21262d"/>
-<rect x="100.0" y="208" width="247.0" height="8" fill="#b392ff"/><rect x="347.0" y="208" width="198.9" height="8" fill="#9b7bff"/><rect x="545.8" y="208" width="133.1" height="8" fill="#58a6ff"/><rect x="678.9" y="208" width="91.5" height="8" fill="#2dd4bf"/><rect x="770.4" y="208" width="29.8" height="8" fill="#f1e05a"/><rect x="800.2" y="208" width="43.8" height="8" fill="#6e7681"/>
+<rect x="100.0" y="208" width="248.5" height="8" fill="#b392ff"/><rect x="348.5" y="208" width="198.2" height="8" fill="#9b7bff"/><rect x="546.8" y="208" width="132.7" height="8" fill="#58a6ff"/><rect x="679.4" y="208" width="91.2" height="8" fill="#2dd4bf"/><rect x="770.6" y="208" width="29.7" height="8" fill="#f1e05a"/><rect x="800.3" y="208" width="43.7" height="8" fill="#6e7681"/>
 <text x="460" y="236" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" letter-spacing="0.5" fill="#6e7681" text-anchor="middle" opacity="1">KOTLIN 33%  ·  C# 27%  ·  TYPESCRIPT 18%  ·  DART 12%  ·  JS 4.0%  ·  OTHER 5.9%</text>
 
 <line x1="0" y1="258" x2="920" y2="258" stroke="#30363d" stroke-width="2"/>
