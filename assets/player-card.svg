@@ -34,7 +34,7 @@
 <line x1="28" y1="330" x2="892" y2="330" stroke="#d8dee4" stroke-width="1"/>
 <text x="28" y="358" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">LANGUAGES</text>
 <rect x="28" y="338" width="864" height="7" fill="#d8dee4"/>
-<rect x="28.0" y="338" width="288.6" height="7" fill="#A97BFF"/><rect x="316.6" y="338" width="230.2" height="7" fill="#7355dd"/><rect x="546.8" y="338" width="154.0" height="7" fill="#3178c6"/><rect x="700.9" y="338" width="105.9" height="7" fill="#00B4AB"/><rect x="806.7" y="338" width="34.5" height="7" fill="#f1e05a"/><rect x="841.3" y="338" width="50.7" height="7" fill="#8c959f"/>
-<text x="892" y="358" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="end" opacity="1">KOTLIN 33%   ·   C# 27%   ·   TYPESCRIPT 18%   ·   DART 12%   ·   JS 4.0%   ·   OTHER 5.9%</text>
+<rect x="28.0" y="338" width="291.4" height="7" fill="#A97BFF"/><rect x="319.4" y="338" width="229.1" height="7" fill="#7355dd"/><rect x="548.5" y="338" width="153.3" height="7" fill="#3178c6"/><rect x="701.8" y="338" width="105.4" height="7" fill="#00B4AB"/><rect x="807.2" y="338" width="34.4" height="7" fill="#f1e05a"/><rect x="841.5" y="338" width="50.5" height="7" fill="#8c959f"/>
+<text x="892" y="358" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="8.5" font-weight="400" letter-spacing="0" fill="#8c959f" text-anchor="end" opacity="1">KOTLIN 34%   ·   C# 27%   ·   TYPESCRIPT 18%   ·   DART 12%   ·   JS 4.0%   ·   OTHER 5.8%</text>
 <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#1f2328" opacity="0.035"/></pattern></defs><rect width="920" height="380" fill="url(#scan)" pointer-events="none"/>
 </svg>
