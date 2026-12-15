@@ -33,7 +33,7 @@
 
     <rect x="38" y="175" width="7" height="7" fill="#8250df"/><rect x="40" y="177" width="3" height="3" fill="#8250df" opacity="0.45"/>
     <text x="53" y="184" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">STREAK</text>
-    <text x="170" y="185" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#1f2328" text-anchor="start" opacity="1">00002</text>
+    <text x="170" y="185" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#1f2328" text-anchor="start" opacity="1">00000</text>
 
     <rect x="480" y="175" width="7" height="7" fill="#9a6700"/><rect x="482" y="177" width="3" height="3" fill="#9a6700" opacity="0.45"/>
     <text x="495" y="184" font-family="'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#57606a" text-anchor="start" opacity="1">BEST</text>
